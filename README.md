@@ -4,6 +4,8 @@
 
 Computer Science student interested in data engineering, software development, and AI.
 
+Currently building my skills through hands-on projects.
+
 ### Currently Learning
 - Python
 - SQL
@@ -14,5 +16,3 @@ Computer Science student interested in data engineering, software development, a
 - Data & Technology
 - Artificial Intelligence
 - Software Development
-
-Currently building my skills through hands-on projects.
